@@ -212,7 +212,7 @@ with open ("Analytic.out", "w") as f:
                % (t, PsiIr, PsiIi, PsiVIr, PsiVIi, PsiDIr, PsiDIi, PsiRIr, PsiRIi, PsiSCr, PsiSCi, PsiDRr (t), PsiDRi (t), PsiVRr (t), PsiVRi (t)))
 
         f.write ("%11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e %11.4e\n"
-                 % (t, PsiIr, PsiIi, PsiVIr, PsiVIi, PsiDIr, PsiDIi, PsiRIr, PsiRIi, PsiSCr, PsiSCi, PsiDRr (t), PsiDRi (t), PsiVRr (t), PsiVRi (t))))
+                 % (t, PsiIr, PsiIi, PsiVIr, PsiVIi, PsiDIr, PsiDIi, PsiRIr, PsiRIi, PsiSCr, PsiSCi, PsiDRr (t), PsiDRi (t), PsiVRr (t), PsiVRi (t)))
 
 f.close ()    
 

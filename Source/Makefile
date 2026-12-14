@@ -2,8 +2,8 @@
 
 C_COMPILER = clang++ 
 C_FLAGS    = -w -O3 -std=c++17 
-C_INCLUDE  = -I/opt/local/include 
-C_LIBS     = -L/opt/local/lib -L/opt/local/lib/libgcc -lgsl -lgslcblas
+C_INCLUDE  = -I/opt/homebrew/include #-I/opt/local/include 
+C_LIBS     = -L/opt/homebrew/lib -lgsl -lgslcblas -lm #-L/opt/local/lib -L/opt/local/lib/libgcc -lgsl -lgslcblas
 
 C_HEADER = Taylor.h
 C_SOURCE = main.cpp Taylor.cpp
