@@ -289,7 +289,7 @@ tuple <complex<double>, complex<double>> Taylor::GetLayerParameters ()
   complex<double> gE  = g + Im * QE;
   complex<double> gEe = g + Im * (QE + Qe);
   complex<double> gEi = g + Im * (QE + Qi);
-  complex<double> gPD = Pperp + (g + Im * (QE + Qi) * D*D);
+  complex<double> gPD = Pperp + (g + Im * (QE + Qi)) * D*D;
   double          PS  = Pphi + Pperp;
   double          PP  = Pphi * Pperp;
   double          PD  = Pphi * D*D /iotae;
@@ -467,7 +467,7 @@ void Taylor::Rhs (double x, vector<complex<double>>& y, vector<complex<double>>&
       complex<double> gE  = g + Im * QE;
       complex<double> gEe = g + Im * (QE + Qe);
       complex<double> gEi = g + Im * (QE + Qi);
-      complex<double> gPD = Pperp + (g + Im * (QE + Qi) * D*D);
+      complex<double> gPD = Pperp + (g + Im * (QE + Qi)) * D*D;
       double          PS  = Pphi + Pperp;
       double          PP  = Pphi * Pperp;
       double          PD  = Pphi * D*D /iotae;
